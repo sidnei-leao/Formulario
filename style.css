@@ -3,10 +3,11 @@
     padding: 0;
     box-sizing: border-box;
     font-family: "Roboto", sans-serif;
+    border: none;
 }
 
 body {
-    background-color: rgba(187, 175, 175, 0.18);
+    background-color: rgba(98, 95, 95, 0.18);
 }
 
 h1 {
@@ -26,11 +27,15 @@ legend {
 
 input,
 select {
-    width: 100%;/* ocupa toda a largura da coluna */
-    padding: 10px;/* aumenta altura */
-    font-size: 16px;/* texto maior */
+    width: 100%;
+    /* ocupa toda a largura da coluna */
+    padding: 10px;
+    /* aumenta altura */
+    font-size: 16px;
+    /* texto maior */
     box-sizing: border-box;
-    border-radius: 15px;/*Arredonda as bordas*/
+    border-radius: 15px;
+    /*Arredonda as bordas*/
 
 }
 
@@ -48,22 +53,85 @@ placeholder:hover {
     color: #ffffff;
 
 }
+
 input:focus::placeholder {
-    color: #000000; /* muda cor do placeholder quando o input está ativo */
+    color: #000000;
+    /* muda cor do placeholder quando o input está ativo */
 }
 
 .container {
     display: flex;
     gap: 40px;
     align-items: flex-start;
-    justify-content: center;/* eixo horizontal */
+    justify-content: center;
+    /* eixo horizontal */
     max-width: 1200px;
-    margin: 0 auto;/* centraliza o container */
-    
+    margin: 0 auto;
+    /* centraliza o container */
+
 }
 
 .sessaoone,
 .sessaotwo {
-    flex: 1; /* cada coluna ocupa metade */
-   
+    flex: 1;
+    /* cada coluna ocupa metade */
+
+}
+
+@media (max-width: 768px) {
+
+    .container {
+        flex-direction: column;
+        align-items: center;
+        /* Centraliza horizontalmente */
+        width: 100%;
+    }
+
+    .sessaoone,
+    .sessaotwo {
+        width: 100%;
+        max-width: 500px;
+        /* controla a largura no celular */
+
+    }
+
+    h1 {
+        text-align: center;
+        font-size: 50px;
+        margin-top: 20px;
+        margin-bottom: 20px;
+        color: rgb(0, 55, 255);
+        transition: 0.3s ease-in-out;
+    }
+
+
+    h1:hover, input:hover, select {
+        text-shadow:
+            0 0 5px rgba(0, 229, 255, 0.8),
+            0 0 10px rgba(0, 229, 255, 0.8),
+            0 0 20px rgba(0, 229, 255, 0.8),
+            0 0 40px rgba(0, 229, 255, 0.8);
+    }
+
+
+    input:focus,
+    select:focus {
+        outline: none;
+        /* border-color: #0080ff31; */
+        box-shadow: 0 0 5px rgba(0, 229, 255, 0.8);
+    }
+
+    input:hover,
+    select:hover,
+    placeholder:hover {
+        background-color: #0000002a;
+        color: rgb(0, 55, 255);
+
+    }
+
+    input:focus::placeholder {
+        color: rgb(0, 55, 255);
+        /* muda cor do placeholder quando o input está ativo */
+    }
+
 }
