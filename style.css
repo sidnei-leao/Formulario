@@ -1,0 +1,69 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+
+body {
+    background-color: rgba(187, 175, 175, 0.18);
+}
+
+h1 {
+    text-align: center;
+    font-size: 70px;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: 900;
+}
+
+legend {
+    font-size: 25px;
+}
+
+input,
+select {
+    width: 100%;/* ocupa toda a largura da coluna */
+    padding: 10px;/* aumenta altura */
+    font-size: 16px;/* texto maior */
+    box-sizing: border-box;
+    border-radius: 15px;/*Arredonda as bordas*/
+
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #02000027;
+    box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.669);
+}
+
+input:hover,
+select:hover,
+placeholder:hover {
+    background-color: #0000002a;
+    color: #ffffff;
+
+}
+input:focus::placeholder {
+    color: #000000; /* muda cor do placeholder quando o input está ativo */
+}
+
+.container {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+    justify-content: center;/* eixo horizontal */
+    max-width: 1200px;
+    margin: 0 auto;/* centraliza o container */
+    
+}
+
+.sessaoone,
+.sessaotwo {
+    flex: 1; /* cada coluna ocupa metade */
+   
+}

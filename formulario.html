@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <!-- GOOGLE FONTS -->
+    <title>Formulário</title>
+</head>
+
+<body>
+
+    <h1>Formulário</h1>
+
+    <form>
+
+        <div class="container">
+            <div class="sessaoone">
+                <fieldset>
+                    <legend><b>Informações Pessoais:</b></legend>
+
+                    <label for="nome">Nome</label><br>
+                    <input type="text" id="nome" name="nome" placeholder="Digite seu nome">
+
+                    <label for="data_nascimento">Data de nascimento</label><br>
+                    <input type="date" id="data_nascimento" name="data_nascimento">
+                    
+                    <label for="estado_civil">Estado Civil</label><br>
+                    <input type="text" id="estado_civil" name="estado_civil" placeholder="Informe o estado civil">
+                    
+                    <label for="tem_filhos">Tem filhos ?</label><br>
+                    <select id="tem_filhos" name="tem_filhos">
+                        <option value="">Selecione</option>
+                        <option value="sim">Sim</option>
+                        <option value="nao">Não</option>
+                    </select>
+                    
+
+                    <label for="moradia">Com quem mora ?</label><br>
+                    <input type="text" id="moradia" name="moradia" placeholder="Informe uma resposta válida">
+                </fieldset><br>
+
+
+                <fieldset>
+                    <legend><b>Informações de endereço:</b></legend>
+
+                    <label for="endereco">Endereço</label><br>
+                    <input type="text" id="endereco" name="endereco" placeholder="Informe o endereço">
+                   
+                    <label for="number">Número</label><br>
+                    <input type="text" id="number" name="number">
+                    
+                    <label for="cep">Cep</label><br>
+                    <input type="text" id="cep" name="cep" placeholder="00000-000">
+                    
+                    <label for="cidade_estado">Cidade/Estado</label><br>
+                    <input type="text" id="cidade_estado" name="cidade_estado" placeholder="São Paulo - SP">
+                    
+
+                </fieldset>
+            </div>
+
+
+            <div class="sessaotwo">
+                <fieldset>
+                    <legend><b>Informações de contato:</b></legend>
+
+                    <label for="telefone">Telefone</label><br>
+                    <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000">
+                    
+                    <label for="celular">Celular</label><br>
+                    <input type="tel" id="celular" name="celular" placeholder="(00) 00000-0000">
+                    
+                    <label for="email">E-mail</label><br>
+                    <input type="email" id="email" name="email" placeholder="Informe o endereço de e-mail">
+                    
+                    <label for="instagram">Instagram</label><br>
+                    <input type="url" id="instagram" name="instagram" placeholder="Informe o @">
+                    
+                    <label for="contato_emergencia">Contato de emergência ?</label><br>
+                    <input type="tel" id="contato_emergencia" name="contato_emergencia" placeholder="(00) 00000-0000">
+                </fieldset><br>
+
+                <fieldset>
+                    <legend><b>Informações Acadêmicas:</b></legend>
+
+                    <label for="escolaridade">Escolaridade</label><br>
+                    <input type="text" id="escolaridade" name="escolaridade" placeholder="Informar grau">
+                    
+                    <label for="possui_faculdade">Possui Faculdade</label><br>
+                    <select id="possui_faculdade" name="possui_faculdade">
+                        <option value="">Selecione</option>
+                        <option value="sim">Sim</option>
+                        <option value="nao">Não</option>
+                    </select>
+                    
+                    <label for="formacao">Formação em:</label><br>
+                    <input type="text" id="formacao" name="formacao" placeholder="Informe a formação">
+                    
+                    <label for="curso_complementar">Curso ou especialidade complementar</label><br>
+                    <input type="text" id="curso_complementar" name="curso_complementar"
+                        placeholder="Informe a qualificação">
+                </fieldset>
+
+            </div>
+
+        </div>
+
+
+    </form>
+
+</body>
+
+</html>
