@@ -26,10 +26,10 @@
                     <legend><b>Informações Pessoais:</b></legend>
 
                     <label for="nome">Nome</label><br>
-                    <input type="text" id="nome" name="nome" placeholder="Digite seu nome">
+                    <input type="text" id="nome" name="nome" required placeholder="Digite seu nome">
 
                     <label for="data_nascimento">Data de nascimento</label><br>
-                    <input type="date" id="data_nascimento" name="data_nascimento">
+                    <input type="date" id="data_nascimento" name="data_nascimento" required>
 
                     <label for="estado_civil">Estado Civil</label><br>
                     <input type="text" id="estado_civil" name="estado_civil" placeholder="Informe o estado civil">
@@ -47,8 +47,8 @@
                 </fieldset><br>
 
 
-                <fieldset>
-                    <legend><b>Informações de endereço:</b></legend>
+                <fieldset class="info-address">
+                    <legend class="address"><b>Informações de endereço:</b></legend>
 
                     <label for="endereco">Endereço</label><br>
                     <input type="text" id="endereco" name="endereco" placeholder="Informe o endereço">
@@ -72,13 +72,16 @@
                     <legend><b>Informações de contato:</b></legend>
 
                     <label for="telefone">Telefone</label><br>
-                    <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000">
+                    <input type="tel" id="telefone" name="telefone" required autocomplete="tel"
+                        placeholder="(00) 00000-0000">
 
                     <label for="celular">Celular</label><br>
-                    <input type="tel" id="celular" name="celular" placeholder="(00) 00000-0000">
+                    <input type="tel" id="celular" name="celular" required autocomplete="tel"
+                        placeholder="(00) 00000-0000">
 
                     <label for="email">E-mail</label><br>
-                    <input type="email" id="email" name="email" placeholder="Informe o endereço de e-mail">
+                    <input type="email" id="email" name="email" required autocomplete="email"
+                        placeholder="Informe o endereço de e-mail">
 
                     <label for="instagram">Instagram</label><br>
                     <input type="url" id="instagram" name="instagram" placeholder="Informe o @">
@@ -87,7 +90,7 @@
                     <input type="tel" id="contato_emergencia" name="contato_emergencia" placeholder="(00) 00000-0000">
                 </fieldset><br>
 
-                <fieldset>
+                <fieldset class="info-academicas">
                     <legend><b>Informações Acadêmicas:</b></legend>
 
                     <label for="escolaridade">Escolaridade</label><br>
@@ -110,6 +113,10 @@
 
             </div>
 
+        </div>
+
+        <div class="c">
+            <button class="botao">Enviar</button>
         </div>
 
 

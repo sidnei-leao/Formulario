@@ -12,7 +12,10 @@ body {
 
 h1 {
     text-align: center;
-    font-size: 70px;
+    font-size: 50px;
+    margin-bottom: 30px;
+    margin-top: 30px;
+
 }
 
 label {
@@ -24,6 +27,20 @@ label {
 legend {
     font-size: 25px;
 }
+
+.address {
+    margin-bottom: 20px;
+}
+
+.info-address,
+.info-academicas {
+    margin-top: 20px;
+}
+
+.info-academicas {
+    margin-bottom: 50px;
+}
+
 
 input,
 select {
@@ -37,6 +54,8 @@ select {
     border-radius: 15px;
     /*Arredonda as bordas*/
 
+    cursor: p;
+
 }
 
 input:focus,
@@ -47,8 +66,7 @@ select:focus {
 }
 
 input:hover,
-select:hover,
-placeholder:hover {
+select:hover {
     background-color: #0000002a;
     color: #ffffff;
 
@@ -68,6 +86,7 @@ input:focus::placeholder {
     max-width: 1200px;
     margin: 0 auto;
     /* centraliza o container */
+    text-align: center;
 
 }
 
@@ -76,6 +95,28 @@ input:focus::placeholder {
     flex: 1;
     /* cada coluna ocupa metade */
 
+}
+
+.botao {
+    display: block;
+    width: 150px;
+    margin: 0 auto;
+    background-color: darkorange;
+    margin-bottom: 20px;
+    padding: 10px 40px;
+    border-radius: 30px;
+    font-size: 20px;
+    cursor: pointer;
+    align-items: center;
+
+}
+
+.botao:hover {
+     background-color: darkorange;
+    /* Cor de fundo mais escura */
+    box-shadow: 0 0 20px rgb(255, 157, 0);
+    /* Sombra brilhante */
+    color: #474747;
 }
 
 @media (max-width: 768px) {
@@ -105,7 +146,9 @@ input:focus::placeholder {
     }
 
 
-    h1:hover, input:hover, select {
+    h1:hover,
+    input:hover,
+    select {
         text-shadow:
             0 0 5px rgba(0, 229, 255, 0.8),
             0 0 10px rgba(0, 229, 255, 0.8),
